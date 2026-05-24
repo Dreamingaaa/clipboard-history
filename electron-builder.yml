@@ -1,0 +1,16 @@
+appId: com.clipboard-history.app
+productName: 历史粘贴板
+directories:
+  output: release
+files:
+  - dist-electron/**/*
+  - node_modules/**/*
+  - package.json
+win:
+  target:
+    - portable
+  artifactName: 历史粘贴板-${version}.${ext}
+  sign: null
+portable:
+  artifactName: 历史粘贴板-${version}.${ext}
+asar: true

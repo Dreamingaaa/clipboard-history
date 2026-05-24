@@ -1,0 +1,8 @@
+node_modules/
+dist-electron/
+release/
+dist/
+*.zip
+*.exe
+.vite/
+C:/Temp/clipboard-bg/
